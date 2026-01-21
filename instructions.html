@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+    <h2>📋 Instructions</h2>
+
+    <p>
+        Please read the following instructions carefully before starting the
+        career assessment test. This assessment is designed to understand your
+        interests, strengths, and preferences to recommend suitable career paths.
+    </p>
+
+    <ul>
+        <li>This test contains <b>20 multiple-choice questions</b></li>
+        <li>Each question has <b>4 options + Other</b></li>
+        <li>There is <b>no negative marking</b></li>
+        <li>Answer all questions honestly for accurate career prediction</li>
+        <li>Your responses will be analyzed using a <b>KNN (K-Nearest Neighbors) Algorithm</b></li>
+        <li>The result will show your <b>best-matched career</b> along with other suitable options</li>
+    </ul>
+
+    <p>
+        ⏱️ The test usually takes <b>5–7 minutes</b> to complete.  
+        Once submitted, your results will be displayed immediately in both
+        <b>textual and graphical form</b>.
+    </p>
+
+    <p style="color:#555;">
+        ⚠️ Note: Please ensure you have a stable internet connection and do not
+        refresh the page during the test.
+    </p>
+
+    <br>
+    <a href="/test"><button>Start Career Assessment</button></a>
+</div>
+
+{% endblock %}

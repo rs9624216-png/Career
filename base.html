@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Career Recommendation System</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+            color: white;
+        }
+        header {
+            padding: 20px;
+            text-align: center;
+            background: rgba(0,0,0,0.5);
+        }
+        .container {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+        .card {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+        }
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: none;
+        }
+        button {
+            background: #00e6e6;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #00b3b3;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: rgba(0,0,0,0.6);
+            font-size: 14px;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🤖 AI Career Recommendation Portal</h1>
+    <p>Powered by Machine Learning (KNN)</p>
+</header>
+<!-- NAVBAR -->
+<nav style="
+    background: rgba(0,0,0,0.65);
+    backdrop-filter: blur(8px);
+    padding: 14px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+">
+
+    <!-- LOGO -->
+    <div style="font-size:1.2rem; font-weight:bold; color:#00e6e6;">
+        🤖 AI Career
+    </div>
+
+    <!-- NAV LINKS -->
+    <div style="display:flex; gap:28px; align-items:center;">
+
+        <a href="/" style="
+            color:white;
+            text-decoration:none;
+            font-weight:500;
+            transition:0.3s;
+        " onmouseover="this.style.color='#00e6e6'"
+           onmouseout="this.style.color='white'">
+            Home
+        </a>
+
+        <a href="/about" style="
+            color:white;
+            text-decoration:none;
+            font-weight:500;
+            transition:0.3s;
+        " onmouseover="this.style.color='#00e6e6'"
+           onmouseout="this.style.color='white'">
+            About
+        </a>
+
+        
+
+        <a href="/result" style="
+            color:white;
+            text-decoration:none;
+            font-weight:500;
+            transition:0.3s;
+        " onmouseover="this.style.color='#00e6e6'"
+           onmouseout="this.style.color='white'">
+            Result
+        </a>
+        <a href="/contact" style="
+            color:white;
+            text-decoration:none;
+            font-weight:500;
+            transition:0.3s;
+        " onmouseover="this.style.color='#00e6e6'"
+           onmouseout="this.style.color='white'">
+            Contact
+        </a>
+
+        <!-- LOGIN BUTTON -->
+        <a href="/login">
+            <button style="
+                background:#00e6e6;
+                border:none;
+                padding:8px 22px;
+                border-radius:25px;
+                font-weight:bold;
+                cursor:pointer;
+                transition:0.3s;
+            " onmouseover="this.style.background='#00b3b3'"
+              onmouseout="this.style.background='#00e6e6'">
+                Login
+            </button>
+        </a>
+        
+            </button>
+        </a>
+
+    </div>
+</nav>
+
+<div class="container">
+    {% block content %}{% endblock %}
+</div>
+
+<!-- FOOTER -->
+<footer style="
+    background: linear-gradient(135deg, #0f2027, #203a43);
+    color: #ddd;
+    padding: 60px 8% 30px;
+    margin-top: 100px;
+">
+    <div style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 40px;
+    ">
+
+        <!-- ABOUT -->
+        <div>
+            <h3 style="color:#00e6e6;">About</h3>
+            <p style="font-size:0.95rem; line-height:1.7;">
+                AI Career Recommendation System uses Machine Learning
+                to guide students and professionals toward the most suitable
+                career paths based on skills and interests.
+            </p>
+        </div>
+
+        <!-- PAGES -->
+        <div>
+            <h3 style="color:#00e6e6;">Quick Links</h3>
+            <ul style="list-style:none; padding:0; line-height:2;">
+                <li><a href="/" style="color:#ddd; text-decoration:none;">Home</a></li>
+                <li><a href="/login" style="color:#ddd; text-decoration:none;">Login</a></li>
+                <li><a href="/about" style="color:#ddd; text-decoration:none;">About</a></li>
+                <li><a href="/contact" style="color:#ddd; text-decoration:none;">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- PARTNERS -->
+        <div>
+            <h3 style="color:#00e6e6;">Partners</h3>
+            <div style="display:flex; gap:12px; flex-wrap:wrap;">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" width="40">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="40" alt="Flask">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="40" alt="TensorFlow">
+
+            </div>
+        </div>
+
+        <!-- SOCIAL -->
+        <div>
+            <h3 style="color:#00e6e6;">Connect With Us</h3>
+            <div style="display:flex; gap:15px; margin-top:10px;">
+                <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="35"></a>
+                <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" width="35"></a>
+                <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" width="35"></a>
+                <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968852.png" width="35"></a>
+            </div>
+        </div>
+    </div>
+
+    <hr style="margin:40px 0; border-color:#444;">
+    <p style="text-align:center; font-size:0.9rem;">
+        © 2026 AI Career Recommendation System | Built with ❤️ using AI
+    </p>
+</footer>
+
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+    <h2>🔐 Student Login</h2>
+
+    <form action="/instructions" method="POST">
+        <label>Student Name</label>
+        <input type="text" name="name" required>
+
+        <label>Email ID</label>
+        <input type="email" name="email" required>
+
+        <label>Education Level</label>
+        <select name="education">
+            <option>Undergraduate</option>
+            <option>Postgraduate</option>
+            <option>Diploma</option>
+        </select>
+
+        <br><br>
+        <button type="submit">Proceed to Test</button>
+    </form>
+</div>
+
+{% endblock %}

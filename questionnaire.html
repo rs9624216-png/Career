@@ -1,0 +1,264 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 style="text-align:center; margin-bottom:20px;">🧠 Career Assessment Questionnaire</h2>
+
+<form action="/result" method="POST" 
+      style="max-width:800px; margin:auto; background-color:#ffffff; padding:25px; border-radius:12px; 
+             box-shadow:0 4px 10px rgba(0,0,0,0.1); color:#000000; font-family:Arial, sans-serif;">
+
+<style>
+/* Card container */
+.card {
+    margin-bottom: 20px;
+    padding: 20px 25px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background-color: #ffffff; /* white background for form */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05); /* subtle shadow */
+    max-width: 700px; /* limit width */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Question label */
+.card label.question {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 18px;
+    font-size: 18px;
+    color: #333;
+}
+
+/* Option wrapper */
+.option {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    gap: 12px; /* space between radio and label */
+}
+
+/* Option label next to radio */
+.option label {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Radio buttons */
+.option input[type="radio"] {
+    flex-shrink: 0; /* prevent shrinking */
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+/* "Other" input field */
+.option input[type="text"] {
+    margin-left: 10px;
+    padding: 6px 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 220px; /* fixed width for text input */
+}
+
+/* Submit button */
+button[type="submit"] {
+    background-color: #007bff;
+    color: #fff;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .option {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .option input[type="text"] {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 5px;
+    }
+}
+</style>
+
+
+
+<!-- Questions 1-20 -->
+
+<div class="card">
+    <label>1. Which activity do you enjoy the most?</label>
+    <div class="option"><input type="radio" name="q1" value="coding" required> Coding</div>
+    <div class="option"><input type="radio" name="q1" value="design"> Designing</div>
+    <div class="option"><input type="radio" name="q1" value="analysis"> Data Analysis</div>
+    <div class="option"><input type="radio" name="q1" value="management"> Managing Teams</div>
+    <div class="option"><input type="radio" name="q1" value="other"> Other <input type="text" name="q1_other" placeholder="Specify"></div>
+</div>
+
+<div class="card">
+    <label>2. Your strongest skill?</label>
+    <div class="option"><input type="radio" name="q2" value="problem-solving" required> Problem Solving</div>
+    <div class="option"><input type="radio" name="q2" value="creativity"> Creativity</div>
+    <div class="option"><input type="radio" name="q2" value="communication"> Communication</div>
+    <div class="option"><input type="radio" name="q2" value="logical-thinking"> Logical Thinking</div>
+    <div class="option"><input type="radio" name="q2" value="other"> Other <input type="text" name="q2_other"></div>
+</div>
+
+<div class="card">
+    <label>3. Which subject did you like most?</label>
+    <div class="option"><input type="radio" name="q3" value="maths" required> Mathematics</div>
+    <div class="option"><input type="radio" name="q3" value="computer"> Computer Science</div>
+    <div class="option"><input type="radio" name="q3" value="arts"> Arts / Design</div>
+    <div class="option"><input type="radio" name="q3" value="commerce"> Commerce / Business</div>
+    <div class="option"><input type="radio" name="q3" value="other"> Other <input type="text" name="q3_other"></div>
+</div>
+
+<div class="card">
+    <label>4. How do you prefer working?</label>
+    <div class="option"><input type="radio" name="q4" value="independent" required> Independently</div>
+    <div class="option"><input type="radio" name="q4" value="team"> In a Team</div>
+    <div class="option"><input type="radio" name="q4" value="leadership"> Leading a Team</div>
+    <div class="option"><input type="radio" name="q4" value="flexible"> Both Solo & Team</div>
+</div>
+
+<div class="card">
+    <label>5. What motivates you most?</label>
+    <div class="option"><input type="radio" name="q5" value="salary" required> High Salary</div>
+    <div class="option"><input type="radio" name="q5" value="innovation"> Innovation</div>
+    <div class="option"><input type="radio" name="q5" value="recognition"> Recognition</div>
+    <div class="option"><input type="radio" name="q5" value="learning"> Continuous Learning</div>
+</div>
+
+<div class="card">
+    <label>6. Preferred work environment?</label>
+    <div class="option"><input type="radio" name="q6" value="office" required> Office</div>
+    <div class="option"><input type="radio" name="q6" value="remote"> Remote</div>
+    <div class="option"><input type="radio" name="q6" value="hybrid"> Hybrid</div>
+    <div class="option"><input type="radio" name="q6" value="field"> Field Work</div>
+</div>
+
+<div class="card">
+    <label>7. How comfortable are you with technology?</label>
+    <div class="option"><input type="radio" name="q7" value="expert" required> Very Comfortable</div>
+    <div class="option"><input type="radio" name="q7" value="intermediate"> Moderate</div>
+    <div class="option"><input type="radio" name="q7" value="beginner"> Beginner</div>
+    <div class="option"><input type="radio" name="q7" value="low"> Not Comfortable</div>
+</div>
+
+<div class="card">
+    <label>8. What type of problems do you enjoy?</label>
+    <div class="option"><input type="radio" name="q8" value="technical" required> Technical</div>
+    <div class="option"><input type="radio" name="q8" value="creative"> Creative</div>
+    <div class="option"><input type="radio" name="q8" value="business"> Business</div>
+    <div class="option"><input type="radio" name="q8" value="social"> Social</div>
+</div>
+
+<div class="card">
+    <label>9. Your communication style?</label>
+    <div class="option"><input type="radio" name="q9" value="written" required> Written</div>
+    <div class="option"><input type="radio" name="q9" value="verbal"> Verbal</div>
+    <div class="option"><input type="radio" name="q9" value="presentation"> Presentation</div>
+    <div class="option"><input type="radio" name="q9" value="minimal"> Minimal</div>
+</div>
+
+<div class="card">
+    <label>10. Interest in data & numbers?</label>
+    <div class="option"><input type="radio" name="q10" value="high" required> High</div>
+    <div class="option"><input type="radio" name="q10" value="medium"> Medium</div>
+    <div class="option"><input type="radio" name="q10" value="low"> Low</div>
+    <div class="option"><input type="radio" name="q10" value="none"> None</div>
+</div>
+
+<div class="card">
+    <label>11. Which tool excites you most?</label>
+    <div class="option"><input type="radio" name="q11" value="programming" required> Programming Tools</div>
+    <div class="option"><input type="radio" name="q11" value="design-tools"> Design Tools</div>
+    <div class="option"><input type="radio" name="q11" value="analytics"> Analytics Tools</div>
+    <div class="option"><input type="radio" name="q11" value="management-tools"> Management Tools</div>
+</div>
+
+<div class="card">
+    <label>12. Risk-taking ability?</label>
+    <div class="option"><input type="radio" name="q12" value="high" required> High</div>
+    <div class="option"><input type="radio" name="q12" value="moderate"> Moderate</div>
+    <div class="option"><input type="radio" name="q12" value="low"> Low</div>
+</div>
+
+<div class="card">
+    <label>13. Do you enjoy learning new skills?</label>
+    <div class="option"><input type="radio" name="q13" value="yes" required> Yes</div>
+    <div class="option"><input type="radio" name="q13" value="sometimes"> Sometimes</div>
+    <div class="option"><input type="radio" name="q13" value="rarely"> Rarely</div>
+</div>
+
+<div class="card">
+    <label>14. Preferred career type?</label>
+    <div class="option"><input type="radio" name="q14" value="technical" required> Technical</div>
+    <div class="option"><input type="radio" name="q14" value="creative"> Creative</div>
+    <div class="option"><input type="radio" name="q14" value="managerial"> Managerial</div>
+    <div class="option"><input type="radio" name="q14" value="entrepreneur"> Entrepreneurial</div>
+</div>
+
+<div class="card">
+    <label>15. How do you handle pressure?</label>
+    <div class="option"><input type="radio" name="q15" value="well" required> Very Well</div>
+    <div class="option"><input type="radio" name="q15" value="average"> Average</div>
+    <div class="option"><input type="radio" name="q15" value="poor"> Poorly</div>
+</div>
+
+<div class="card">
+    <label>16. Interest in AI & future tech?</label>
+    <div class="option"><input type="radio" name="q16" value="high" required> High</div>
+    <div class="option"><input type="radio" name="q16" value="medium"> Medium</div>
+    <div class="option"><input type="radio" name="q16" value="low"> Low</div>
+</div>
+
+<div class="card">
+    <label>17. Preferred decision-making style?</label>
+    <div class="option"><input type="radio" name="q17" value="data" required> Data-driven</div>
+    <div class="option"><input type="radio" name="q17" value="intuition"> Intuition-based</div>
+    <div class="option"><input type="radio" name="q17" value="discussion"> Discussion-based</div>
+</div>
+
+<div class="card">
+    <label>18. Long-term career goal?</label>
+    <div class="option"><input type="radio" name="q18" value="expert" required> Subject Expert</div>
+    <div class="option"><input type="radio" name="q18" value="leader"> Leader / Manager</div>
+    <div class="option"><input type="radio" name="q18" value="founder"> Startup Founder</div>
+</div>
+
+<div class="card">
+    <label>19. How structured do you like work?</label>
+    <div class="option"><input type="radio" name="q19" value="structured" required> Very Structured</div>
+    <div class="option"><input type="radio" name="q19" value="flexible"> Flexible</div>
+    <div class="option"><input type="radio" name="q19" value="chaotic"> Dynamic / Fast-paced</div>
+</div>
+
+<div class="card">
+    <label>20. Which career excites you most right now?</label>
+    <div class="option"><input type="radio" name="q20" value="software" required> Software Engineer</div>
+    <div class="option"><input type="radio" name="q20" value="data"> Data Scientist</div>
+    <div class="option"><input type="radio" name="q20" value="designer"> UI/UX Designer</div>
+    <div class="option"><input type="radio" name="q20" value="manager"> Product/Project Manager</div>
+</div>
+
+<button type="submit">🚀 Submit Assessment</button>
+
+</form>
+
+{% endblock %}

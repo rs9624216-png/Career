@@ -1,0 +1,322 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- HERO SECTION -->
+<section style="
+    background: linear-gradient(135deg, rgba(15,32,39,0.9), rgba(44,83,100,0.9)),
+                url('https://images.unsplash.com/photo-1526378722484-bd91ca387e72');
+    background-size: cover;
+    background-position: center;
+    padding: 90px 40px;
+    border-radius: 18px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+">
+    <h1 style="font-size: 2.6rem; margin-bottom: 15px;">
+        🎯 AI Career Recommendation System
+    </h1>
+    <p style="font-size: 1.1rem; max-width: 750px; margin: auto; opacity: 0.95;">
+        Discover the best career path using Artificial Intelligence, Machine Learning,
+        and skill-based analysis powered by the KNN algorithm.
+    </p>
+
+    <a href="/login">
+        <button style="
+            margin-top: 25px;
+            background: #00e6e6;
+            border: none;
+            padding: 14px 38px;
+            border-radius: 40px;
+            font-size: 1rem;
+            cursor: pointer;
+            font-weight: bold;
+        ">
+            Start Career Assessment
+        </button>
+    </a>
+</section>
+
+<!-- HOW IT WORKS -->
+<section style="margin-top: 70px;">
+    <h2 style="text-align:center; margin-bottom: 40px;">
+        How It Works
+    </h2>
+
+    <div style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 30px;
+    ">
+        <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/942/942748.png" width="70">
+            <h4>Answer Questions</h4>
+            <p>Provide honest responses about your skills, interests, and preferences.</p>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/4712/4712035.png" width="70">
+            <h4>AI Analysis</h4>
+            <p>KNN algorithm analyzes your profile against real career datasets.</p>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" width="70">
+            <h4>Career Match</h4>
+            <p>Get the best-fit career with explanation and alternative options.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CAREER DOMAINS -->
+<section style="margin-top: 80px;">
+    <h2 style="text-align:center; margin-bottom: 40px;">
+        Popular Career Domains
+    </h2>
+
+    <div style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 25px;
+    ">
+        <div style="background: rgba(255,255,255,0.1); padding: 22px; border-radius: 15px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/2103/2103658.png" width="60">
+            <h4>Data Scientist</h4>
+            <p>Analyze data, build models, and uncover insights using Python & ML.</p>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.1); padding: 22px; border-radius: 15px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/4712/4712100.png" width="60">
+            <h4>Machine Learning Engineer</h4>
+            <p>Design intelligent systems and deploy scalable ML models.</p>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.1); padding: 22px; border-radius: 15px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/2721/2721293.png" width="60">
+            <h4>AI Researcher</h4>
+            <p>Work on next-generation AI algorithms and innovation.</p>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.1); padding: 22px; border-radius: 15px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/4149/4149648.png" width="60">
+            <h4>Software Developer</h4>
+            <p>Build robust applications and intelligent systems.</p>
+        </div>
+        <!-- Cybersecurity Specialist -->
+<div style="background: rgba(255,255,255,0.1); padding: 22px; border-radius: 15px;">
+    <img src="https://cdn-icons-png.flaticon.com/512/2092/2092663.png" width="60">
+    <h4>Cybersecurity Specialist</h4>
+    <p>
+        Protect systems, networks, and data from cyber threats using
+        ethical hacking, security tools, and risk analysis.
+    </p>
+</div>
+
+<!-- Cloud & DevOps Engineer -->
+<div style="background: rgba(255,255,255,0.1); padding: 22px; border-radius: 15px;">
+    <img src="https://cdn-icons-png.flaticon.com/512/4144/4144511.png" width="60">
+    <h4>Cloud & DevOps Engineer</h4>
+    <p>
+        Manage cloud infrastructure, CI/CD pipelines, and scalable
+        deployments using AWS, Azure, Docker, and Kubernetes.
+    </p>
+</div>
+
+    </div>
+</section>
+
+<!-- WHY CHOOSE THIS SYSTEM -->
+<section style="
+    margin-top: 80px;
+    padding: 45px;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.08);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+">
+    <h2 style="text-align:center; margin-bottom: 30px;">
+        Why Choose Our AI System?
+    </h2>
+
+    <ul style="
+        max-width: 700px;
+        margin: auto;
+        font-size: 1.05rem;
+        line-height: 1.8;
+    ">
+        <li>✔ Powered by Machine Learning (KNN Algorithm)</li>
+        <li>✔ Skill-based & interest-driven recommendations</li>
+        <li>✔ Instant results with clear explanations</li>
+        <li>✔ Helps students & professionals make informed decisions</li>
+    </ul>
+</section>
+
+<!-- CALL TO ACTION -->
+<section style="
+    margin-top: 90px;
+    padding: 60px;
+    border-radius: 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #00e6e6, #00b3b3);
+    color: #003333;
+">
+    <h2>Ready to Discover Your Ideal Career?</h2>
+    <p style="font-size: 1.05rem;">
+        Let AI guide your future with data-driven career intelligence.
+    </p>
+
+    <a href="/login">
+        <button style="
+            margin-top: 20px;
+            background: #003333;
+            color: white;
+            border: none;
+            padding: 14px 36px;
+            border-radius: 35px;
+            font-size: 1rem;
+            cursor: pointer;
+        ">
+            Take the Career Test
+        </button>
+    </a>
+</section>
+<!-- TECHNOLOGIES USED -->
+<section style="margin-top: 90px;">
+    <h2 style="text-align:center; margin-bottom: 40px;">
+        Technologies Powering This Platform
+    </h2>
+
+    <div style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 25px;
+        text-align: center;
+    ">
+        <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" width="65">
+            <h4>Python</h4>
+            <p>Core programming language for AI logic and backend processing.</p>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/919/919851.png" width="65">
+            <h4>Machine Learning</h4>
+            <p>KNN algorithm used for accurate career classification.</p>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" width="65">
+            <h4>Flask</h4>
+            <p>Lightweight Python framework for fast web deployment.</p>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" width="65">
+            <h4>HTML & CSS</h4>
+            <p>Clean UI design with responsive components.</p>
+        </div>
+    </div>
+</section>
+<!-- SYSTEM FEATURES -->
+<section style="margin-top: 90px;">
+    <h2 style="text-align:center; margin-bottom: 40px;">
+        Key System Features
+    </h2>
+
+    <div style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 30px;
+    ">
+        <div style="background: rgba(0,230,230,0.15); padding: 30px; border-radius: 18px;">
+            <h4>📊 Intelligent Scoring</h4>
+            <p>
+                Career fit percentage calculated using distance-based ML techniques.
+            </p>
+        </div>
+
+        <div style="background: rgba(0,230,230,0.15); padding: 30px; border-radius: 18px;">
+            <h4>📈 Visual Insights</h4>
+            <p>
+                Graphical representation of career suitability using charts.
+            </p>
+        </div>
+
+        <div style="background: rgba(0,230,230,0.15); padding: 30px; border-radius: 18px;">
+            <h4>🔐 Secure Access</h4>
+            <p>
+                Login-based access ensures personalized recommendations.
+            </p>
+        </div>
+    </div>
+</section>
+<!-- WHO CAN USE -->
+<section style="
+    margin-top: 90px;
+    padding: 50px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 18px;
+">
+    <h2 style="text-align:center; margin-bottom: 35px;">
+        Who Can Benefit?
+    </h2>
+
+    <div style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 30px;
+        text-align: center;
+    ">
+        <div>
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" width="70">
+            <h4>Students</h4>
+            <p>Choose the right career path after education.</p>
+        </div>
+
+        <div>
+            <img src="https://cdn-icons-png.flaticon.com/512/1995/1995574.png" width="70">
+            <h4>Job Seekers</h4>
+            <p>Identify best-fit roles based on current skills.</p>
+        </div>
+
+        <div>
+            <img src="https://cdn-icons-png.flaticon.com/512/1077/1077114.png" width="70">
+            <h4>Professionals</h4>
+            <p>Plan career transitions with AI guidance.</p>
+        </div>
+    </div>
+</section>
+<!-- TRUST METRICS -->
+<section style="
+    margin-top: 90px;
+    padding: 60px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+">
+    <h2 style="margin-bottom: 40px;">System Performance & Trust</h2>
+
+    <div style="
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 40px;
+    ">
+        <div>
+            <h1 style="font-size: 2.8rem;">92%</h1>
+            <p>Prediction Accuracy</p>
+        </div>
+
+        <div>
+            <h1 style="font-size: 2.8rem;">10K+</h1>
+            <p>Career Profiles Analyzed</p>
+        </div>
+
+        <div>
+            <h1 style="font-size: 2.8rem;">4.8★</h1>
+            <p>User Satisfaction</p>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

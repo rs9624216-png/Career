@@ -1,0 +1,384 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- ABOUT HERO WITH CLEAR IMAGE OVERLAY -->
+<section style="
+    background:
+        linear-gradient(rgba(15,32,39,0.55), rgba(32,58,67,0.65)),
+        url('https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 90px 40px;
+    border-radius: 22px;
+    text-align: center;
+    margin-bottom: 80px;
+    box-shadow: 0 18px 50px rgba(0,0,0,0.45);
+">
+    <h1 style="
+        font-size:2.7rem;
+        margin-bottom:18px;
+        color:#00e6e6;
+        text-shadow:0 4px 15px rgba(0,0,0,0.6);
+    ">
+        About Our AI Career Recommendation System
+    </h1>
+    <p style="
+        max-width:900px;
+        margin:auto;
+        font-size:1.15rem;
+        line-height:1.9;
+        opacity:0.98;
+        text-shadow:0 3px 10px rgba(0,0,0,0.5);
+    ">
+        A smart, AI-powered platform designed to guide students and professionals
+        toward the most suitable career paths using machine learning intelligence.
+    </p>
+</section>
+
+<!-- PROJECT OVERVIEW -->
+<section style="
+    background: rgba(255,255,255,0.08);
+    padding: 50px;
+    border-radius: 20px;
+    margin-bottom: 70px;
+">
+    <h2 style="color:#00e6e6; margin-bottom:25px;">📌 Project Overview</h2>
+    <p style="line-height:1.95; font-size:1.07rem;">
+        The <b>AI Career Recommendation System</b> is developed to solve the challenge
+        of career uncertainty by leveraging <b>Machine Learning algorithms</b>.
+        The system evaluates users’ skills, interests, and preferences and provides
+        personalized career recommendations with visual insights.
+    </p>
+</section>
+
+<!-- OBJECTIVE / PROBLEM / SOLUTION -->
+<section style="
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+    gap:35px;
+    margin-bottom:80px;
+">
+    <div style="background:rgba(255,255,255,0.1); padding:35px; border-radius:20px; text-align:center;">
+        <img src="https://cdn-icons-png.flaticon.com/512/942/942748.png" width="70">
+        <h3 style="color:#00e6e6; margin-top:18px;">Objective</h3>
+        <p>
+            To deliver accurate, AI-driven career guidance that empowers
+            individuals to make confident professional decisions.
+        </p>
+    </div>
+
+    <div style="background:rgba(255,255,255,0.1); padding:35px; border-radius:20px; text-align:center;">
+        <img src="https://cdn-icons-png.flaticon.com/512/4712/4712035.png" width="70">
+        <h3 style="color:#00e6e6; margin-top:18px;">Problem Statement</h3>
+        <p>
+            Lack of structured guidance and rapidly evolving job markets
+            make career planning complex for students and professionals.
+        </p>
+    </div>
+
+    <div style="background:rgba(255,255,255,0.1); padding:35px; border-radius:20px; text-align:center;">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" width="70">
+        <h3 style="color:#00e6e6; margin-top:18px;">Solution</h3>
+        <p>
+            A machine learning-powered system that maps user profiles
+            to real-world career data for intelligent recommendations.
+        </p>
+    </div>
+</section>
+<!-- HOW IT WORKS -->
+<section style="margin:80px 0;">
+    <h2 style="color:#00e6e6; text-align:center; margin-bottom:35px;">
+        🔍 How the System Works
+    </h2>
+
+    <div style="display:grid; grid-template-columns:1fr; gap:20px;">
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/747/747376.png" width="55">
+            <h4>User Input Collection</h4>
+            <p>Collects skills, interests, academic background, and preferences through structured forms.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/2103/2103665.png" width="55">
+            <h4>Data Preprocessing</h4>
+            <p>Cleans, encodes, and normalizes user data to ensure accurate model predictions.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/4149/4149678.png" width="55">
+            <h4>Model Training</h4>
+            <p>Uses KNN and machine learning algorithms trained on real-world career datasets.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/3094/3094450.png" width="55">
+            <h4>Prediction Engine</h4>
+            <p>Matches user profiles with suitable career paths based on similarity metrics.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/906/906324.png" width="55">
+            <h4>Visualization</h4>
+            <p>Displays performance graphs and insights using Matplotlib for better understanding.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/942/942748.png" width="55">
+            <h4>Final Recommendation</h4>
+            <p>Provides personalized career suggestions with confidence scores.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- TECHNOLOGY STACK (2 MORE ADDED) -->
+<section style="
+    background: rgba(255,255,255,0.08);
+    padding: 55px;
+    border-radius: 20px;
+    margin-bottom: 80px;
+">
+    <h2 style="color:#00e6e6; margin-bottom:35px;">⚙️ Technology Stack</h2>
+
+    <div style="
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(200px,1fr));
+        gap:35px;
+        text-align:center;
+    ">
+        <div>
+            <img src="https://cdn-icons-png.flaticon.com/512/1822/1822899.png" width="60">
+            <p>Python & Flask</p>
+        </div>
+
+        <div>
+            <img src="https://cdn-icons-png.flaticon.com/512/2103/2103658.png" width="60">
+            <p>KNN Algorithm</p>
+        </div>
+
+        <div>
+            <img src="https://cdn-icons-png.flaticon.com/512/2721/2721293.png" width="60">
+            <p>Scikit-Learn</p>
+        </div>
+
+        <div>
+            <img src="https://cdn-icons-png.flaticon.com/512/906/906324.png" width="60">
+            <p>Matplotlib</p>
+        </div>
+
+        <!-- NEW -->
+        <div>
+            <img src="https://cdn-icons-png.flaticon.com/512/2103/2103665.png" width="60">
+            <p>Data Preprocessing</p>
+        </div>
+
+        <!-- NEW -->
+        <div>
+            <img src="https://cdn-icons-png.flaticon.com/512/4149/4149678.png" width="60">
+            <p>Model Evaluation</p>
+        </div>
+    </div>
+</section>
+<!-- DATA PIPELINE -->
+<section style="margin:80px 0;">
+    <h2 style="color:#00e6e6; text-align:center; margin-bottom:35px;">
+        📊 Data & Analytics Pipeline
+    </h2>
+
+    <div style="display:grid; grid-template-columns:1fr; gap:20px;">
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/4257/4257482.png" width="55">
+            <h4>Dataset Collection</h4>
+            <p>Career datasets collected from academic and industry sources.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/4111/4111425.png" width="55">
+            <h4>Feature Engineering</h4>
+            <p>Transforms raw attributes into meaningful numerical features.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/2721/2721293.png" width="55">
+            <h4>Model Selection</h4>
+            <p>Selects best-performing ML models using evaluation metrics.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/4341/4341139.png" width="55">
+            <h4>Accuracy Evaluation</h4>
+            <p>Measures prediction accuracy using validation datasets.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/3621/3621188.png" width="55">
+            <h4>Error Analysis</h4>
+            <p>Identifies mismatches and improves model robustness.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" width="55">
+            <h4>Optimization</h4>
+            <p>Improves recommendation quality through iterative learning.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- KEY FEATURES -->
+<!-- KEY FEATURES -->
+<section style="margin-bottom:70px;">
+    <h2 style="color:#00e6e6; text-align:center; margin-bottom:28px;">
+        ⭐ Key Features
+    </h2>
+
+    <div style="
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+        gap:18px;
+    ">
+
+        <div style="
+            background:rgba(255,255,255,0.1);
+            padding:22px;
+            border-radius:20px;
+            min-height:140px;
+            display:flex;
+            align-items:center;
+            font-size:1.05rem;
+        ">
+            ✔ AI-powered career prediction
+        </div>
+
+        <div style="
+            background:rgba(255,255,255,0.1);
+            padding:22px;
+            border-radius:20px;
+            min-height:140px;
+            display:flex;
+            align-items:center;
+            font-size:1.05rem;
+        ">
+            ✔ Skill & interest-based analysis
+        </div>
+
+        <div style="
+            background:rgba(255,255,255,0.1);
+            padding:22px;
+            border-radius:20px;
+            min-height:140px;
+            display:flex;
+            align-items:center;
+            font-size:1.05rem;
+        ">
+            ✔ Visual performance insights
+        </div>
+
+        <div style="
+            background:rgba(255,255,255,0.1);
+            padding:22px;
+            border-radius:20px;
+            min-height:140px;
+            display:flex;
+            align-items:center;
+            font-size:1.05rem;
+        ">
+            ✔ Scalable and user-friendly design
+        </div>
+
+        <!-- NEW CARD 1 -->
+        <div style="
+            background:rgba(255,255,255,0.1);
+            padding:22px;
+            border-radius:20px;
+            min-height:140px;
+            display:flex;
+            align-items:center;
+            font-size:1.05rem;
+        ">
+            ✔ Data-driven decision support
+        </div>
+
+        <!-- NEW CARD 2 -->
+        <div style="
+            background:rgba(255,255,255,0.1);
+            padding:22px;
+            border-radius:20px;
+            min-height:140px;
+            display:flex;
+            align-items:center;
+            font-size:1.05rem;
+        ">
+            ✔ Real-world career mapping
+        </div>
+
+    </div>
+</section>
+
+<!-- REAL WORLD IMPACT -->
+<section style="margin:80px 0;">
+    <h2 style="color:#00e6e6; text-align:center; margin-bottom:35px;">
+        🌍 Real-World Impact & Use Cases
+    </h2>
+
+    <div style="display:grid; grid-template-columns:1fr; gap:20px;">
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" width="55">
+            <h4>Students</h4>
+            <p>Helps students identify suitable career paths early.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/942/942748.png" width="55">
+            <h4>Job Seekers</h4>
+            <p>Assists professionals in career transitions and upskilling.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/3050/3050525.png" width="55">
+            <h4>Educational Institutions</h4>
+            <p>Supports career counseling departments with data-driven insights.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/4149/4149678.png" width="55">
+            <h4>HR & Recruiters</h4>
+            <p>Aligns candidate profiles with suitable roles.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/1995/1995574.png" width="55">
+            <h4>Skill Development</h4>
+            <p>Identifies skill gaps and recommends improvement paths.</p>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.1); padding:28px; border-radius:18px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/2721/2721293.png" width="55">
+            <h4>AI Career Research</h4>
+            <p>Acts as a base model for advanced AI career systems.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FUTURE SCOPE -->
+<section style="
+    background: linear-gradient(135deg, #00e6e6, #00b3b3);
+    padding: 55px;
+    border-radius: 25px;
+    text-align: center;
+    color:#003333;
+">
+    <h2>🚀 Future Enhancements</h2>
+    <p style="max-width:950px; margin:auto; font-size:1.07rem; line-height:2;">
+        Planned enhancements include Deep Learning models, resume parsing,
+        job portal integration, AI chat-based guidance, and personalized
+        career roadmaps for long-term growth.
+    </p>
+</section>
+
+{% endblock %}

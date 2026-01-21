@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card" style="display: flex; gap: 30px; align-items: flex-start; padding: 20px;">
+
+    <!-- Left Column: Text Info -->
+    <div style="flex: 1;">
+        <h2>🎯 Career Recommendation Result</h2>
+
+        <h3>Best Matched Career:</h3>
+        <h1 style="color:#00e6e6;">{{ career }}</h1>
+
+        <h3>Other Suitable Career Options:</h3>
+        <ul>
+            {% for option in options %}
+                <li>{{ option }}</li>
+            {% endfor %}
+        </ul>
+
+        <h3>Reasoning:</h3>
+        <p>{{ explanation }}</p>
+
+        <br>
+        <a href="/"><button>Logout</button></a>
+    </div>
+
+    <!-- Right Column: Graphical Representation -->
+    <div style="flex: 1;">
+        <h3>Career Fit Graph</h3>
+        <!-- Embed dynamic plot -->
+        <img src="data:image/png;base64,{{ graph_base64 }}" alt="Career Graph" style="max-width: 100%;">
+    </div>
+
+</div>
+
+{% endblock %}
